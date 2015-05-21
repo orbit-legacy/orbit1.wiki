@@ -6,7 +6,6 @@ This is a rough roadmap of features that the Orbit Team is considering for futur
 * Typed IDs for Actors.
 * Clean up the Distributed Cache.
 * REST Server.
-* Review naming of public interface (IActor, OrbitStage, OrbitActor, ActorObserver etc).
 * Move @OnlyIfActivated to an extension.
 * More advanced placement and lifetime options for Actors.
 
