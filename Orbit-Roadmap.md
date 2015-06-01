@@ -3,7 +3,7 @@ This is a rough roadmap of features that the Orbit Team is considering for futur
 ###Orbit 1.x
 * Better cluster partition handling (Fully documented).
 * Actor Reentrancy.
-* Full metrics system
+* Full metrics system.
 * Typed IDs for Actors.
 * Clean up the Distributed Cache.
 * REST Server.
