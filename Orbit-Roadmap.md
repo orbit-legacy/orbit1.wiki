@@ -9,7 +9,8 @@ This is a rough roadmap of features that the Orbit Team is considering for futur
 * REST Server.
 * Move @OnlyIfActivated to an extension.
 * More advanced placement and lifetime options for Actors.
+* Distributed Transactions
+* Event Sourcing
 
 ###Orbit 2.x
 * Streams
-* Event Sourcing
