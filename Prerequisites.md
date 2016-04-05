@@ -1,5 +1,5 @@
 # Required Software
-The minimum requires for Orbit are:
+The minimum requirements for Orbit are:
 * [Java 8 SE SDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or above.
 * [Maven 3.1](http://maven.apache.org/) or above.
 
