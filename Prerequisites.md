@@ -4,5 +4,5 @@ The minimum requires for Orbit are:
 * [Maven 3.1](http://maven.apache.org/) or above.
 
 # Recommended Software
-* [Git](http://git-scm.com/) is reuiqred if you want to get and build the Orbit code manually.
+* [Git](http://git-scm.com/) is required if you want to get and build the Orbit code manually.
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/) is our preferred IDE.
