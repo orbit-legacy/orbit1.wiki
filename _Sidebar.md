@@ -2,5 +2,5 @@
 * [[Prerequisites]]
 
 ### Concepts
-* [[Actors|Concepts - Actors]]
-* [[Tasks & Async | Concepts - Tasks and Async]]
+* [[Actors|Concepts: Actors]]
+* [[Tasks & Async|Concepts: Tasks and Async]]
