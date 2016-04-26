@@ -5,7 +5,7 @@ Observers allow external code to register with an actor. The actor is then able 
 
 Orbit provides the network layer, addressability and messaging to the developer so they don’t need to be concerned about the low level details of how an observer notification is handled.
 
-**Important Note**: Using observers is still a valid way to work with the framework, but in many cases [[streams|Concepts: Streams]] may be a better fit.
+**Important Note**: Using observers is still a valid way to work with the framework, but in many cases [[streams|Concepts: Streams]] may be a better fit for new applications. Make a decision based on your specific use case.
 
 # Working With Observers
 ## Observer Interfaces
