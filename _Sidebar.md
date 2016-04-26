@@ -7,8 +7,9 @@
 
 ### Concepts
 * [[Actors|Concepts: Actors]]
-* [[Tasks & Async|Concepts: Tasks and Async]]
 * [[Stage| Concepts: Stage]]
+* [[Tasks & Async|Concepts: Tasks and Async]]
+* [[Runtime vs Core|Concepts: Runtime vs Core]]
 * [[Persistent State|Concepts: Persistent State]]
   * [[Active Record|Concepts: Active Record State]]
   * [[Event Sourcing|Concepts: Event Sourced State]]
