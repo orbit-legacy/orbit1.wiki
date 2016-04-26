@@ -23,7 +23,7 @@ Replace [ORBIT-VERSION] with the latest version of Orbit (see [Releases](https:/
         <dependency>
             <groupId>cloud.orbit</groupId>
             <artifactId>orbit-runtime</artifactId>
-            <version>0.8.2</version>
+            <version>[ORBIT-VERSION]</version>
         </dependency>
     </dependencies>
 </project>
