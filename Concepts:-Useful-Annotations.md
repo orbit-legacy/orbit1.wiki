@@ -45,3 +45,11 @@ Task<String> getAccountName(int id);
 This message caches its result, on a per actor, per parameter-set basis.  The data persists for the given duration, or until at least the specified number of entries has been reached (whichever constraint is encountered first).  Cached values are not guaranteed to immediately evict once maxEntries has been reached.
 
 Caches can be force-flushed using ExecutionCacheFlushController.
+
+# DTO Annotations
+## Immutable
+```java
+@Immutable
+public class SomeMessageDTO {}
+```
+Denotes that an object is considered immutable and therefore the framework does not need to clone it. The application must ensure that the object is actually immutable and does not change once it has been passed to the framework. 
