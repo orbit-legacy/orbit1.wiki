@@ -2,7 +2,7 @@ Orbit can be extended by extensions, this page serves as a list to locate useful
 
 | Extension| Type |  Description  |Official|
 |:---------|:-----|:--------------|:-------|
-|[Infinispan/JGroups](https://github.com/orbit/orbit/tree/master/actors/infinispan-cluster)|ClusterPeer|The built-in ClusterPeer extensionfor Orbit, using Infinispan and JGroups|Yes|
+|[Infinispan/JGroups](https://github.com/orbit/orbit/tree/master/actors/infinispan-cluster)|ClusterPeer|The built-in ClusterPeer extension for Orbit, using Infinispan and JGroups|Yes|
 |[JSON](https://github.com/orbit/orbit/tree/master/actors/json)|Storage/Serializer|The built-in InMemoryStorageExtension and JSON serializer|Yes|
 |[SimpleStream](https://github.com/orbit/orbit/tree/master/actors/runtime/src/main/java/cloud/orbit/actors/streams/simple)|Stream|The built-in simple stream extension|Yes|
 |[DynamoDB](https://github.com/orbit/orbit-dynamodb)|Storage|AWS DynamoDB Storage Extension|Yes|
