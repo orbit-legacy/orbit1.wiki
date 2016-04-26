@@ -9,5 +9,7 @@
 * [[Tasks & Async|Concepts: Tasks and Async]]
 * [[Stage| Concepts: Stage]]
 * [[Persistent State|Concepts: Persistent State]]
+  * [[Active Record|Concepts: Active Record State]]
+  * [[Event Sourcing|Concepts: Event Sourced State]]
 
 ### Advanced
