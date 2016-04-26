@@ -12,5 +12,6 @@
   * [[Active Record|Concepts: Active Record State]]
   * [[Event Sourcing|Concepts: Event Sourced State]]
 * [[Streams|Concepts: Streams]]
+* [[Stateless Workers|Concepts: Stateless Workers]]
 
 ### Advanced
