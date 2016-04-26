@@ -54,7 +54,7 @@ public Task doWriteState()
 {
     return writeState();
 }
-```java
+```
 
 ## Clearing State
 While actors are never created or destroyed in Orbit, developers can choose to clear an actors state if they wish.
