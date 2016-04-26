@@ -11,5 +11,6 @@
 * [[Persistent State|Concepts: Persistent State]]
   * [[Active Record|Concepts: Active Record State]]
   * [[Event Sourcing|Concepts: Event Sourced State]]
+* [[Streams|Concepts: Streams]]
 
 ### Advanced
