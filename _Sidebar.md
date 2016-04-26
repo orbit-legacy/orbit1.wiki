@@ -1,5 +1,6 @@
 ### Getting Started
 * [[Prerequisites|Getting Started: Prerequisites]]
+* [[Hello World|Getting Stated: Hello World]]
 
 ### Quick Links
 * [[Extensions]]
