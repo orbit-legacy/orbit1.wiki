@@ -81,7 +81,7 @@ public class HelloActor extends AbstractActor implements Hello
 The final step to get a working example is for us to actually use the actor.
 
 **Main.java**
-```
+```java
 package cloud.orbit.samples.helloworld;
 
 import cloud.orbit.actors.Actor;
