@@ -2,7 +2,7 @@
 * [[Prerequisites|Getting Started: Prerequisites]]
 
 ### Quick Links
-* [[Storage Extensions]]
+* [[Extensions]]
 
 ### Concepts
 * [[Actors|Concepts: Actors]]
