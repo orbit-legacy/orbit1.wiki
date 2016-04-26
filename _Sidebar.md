@@ -21,4 +21,4 @@
 * [[Useful Annotations|Concepts: Useful Annotations]]
 
 ### Advanced
-[[JGroups Cluster Config|Advanced: JGroups Cluster Configuration]]
+* [[JGroups Cluster Config|Advanced: JGroups Cluster Configuration]]
