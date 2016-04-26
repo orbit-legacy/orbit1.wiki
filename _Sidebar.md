@@ -3,7 +3,7 @@
 * [[Hello World|Getting Started: Hello World]]
 
 ### Quick Links
-* [[Extensions]]
+* [[Extensions Directory]]
 
 ### Concepts
 * [[Actors|Concepts: Actors]]
