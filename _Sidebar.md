@@ -15,6 +15,6 @@
 * [[Stateless Workers|Concepts: Stateless Workers]]
 * [[Timers|Concepts: Timers]]
 * [[Reminders|Concepts: Reminders]]
-* [[Observers:Concepts: Observers]]
+* [[Observers|Concepts: Observers]]
 
 ### Advanced
