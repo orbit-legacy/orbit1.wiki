@@ -6,9 +6,9 @@ A collection of stages is known as a cluster. Typically one stage will be used f
 Stages can be added to or removed from a cluster dynamically.
 
 # Clustering
-The default Orbit configuration uses UDP Multicast combined with JGroups and Infinispan to cluster servers together.
+The default Orbit configuration uses UDP Multicast combined with JGroups and Infinispan to cluster servers together using a unique cluster name.
 
-UDP Multicast is not suitable for cloud deployments, so Orbit allows developers to override this default configuration with other options.
+UDP Multicast is not suitable for cloud deployments, so Orbit allows developers to [[override|Advanced: JGroups Cluster Configuration]] this default configuration with other options.
 
 # Modes
 ## Host
