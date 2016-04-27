@@ -2,21 +2,21 @@
 ## StatelessWorker
 ```java
 @StatelessWorker
-public interface MyActor extends Actor {}
+interface MyActor extends Actor {}
 ```
 Causes your actor to be a stateless worker. See [[stateless workers|Concepts: Stateless Workers]].
 
 ## NoIdentity
 ```java
 @NoIdentity
-public interface MyActor extends Actor {}
+interface MyActor extends Actor {}
 ```
 Denotes that this actor does not have an identity and acts as a singleton. Actor is accessed using Actor.getReference(clazz) instead of Actor.getReference(clazz, id).
 
 ## PreferLocalPlacement
 ```java
 @PreferLocalPlacement(percentile=100)
-public interface MyActor extends Actor {}
+interface MyActor extends Actor {}
 ```
 Denotes that this actor should prefer to be placed locally if not already activated and the local node is capable of hosting it. Optional percentile value allows developers to define the likelihood of preferring local placement (default 100). 
 
@@ -24,7 +24,7 @@ Denotes that this actor should prefer to be placed locally if not already activa
 ## OneWay
 ```java
 @OneWay
-public Task someMessage();
+Task someMessage();
 ```
 This message is OneWay.  No result (value or status) will be returned, no guarantee that message will be processed.
 The Task might contain an exception if there was a problem locating the target object or serializing the message.
@@ -32,7 +32,7 @@ The Task might contain an exception if there was a problem locating the target o
 ## OnlyIfActivated
 ```java
 @OnlyIfActivated
-public Task someMessage();
+Task someMessage();
 ```
 This message is only executed if the actor has already been activated.  Unlike normal messages, this will not cause an actor to activate.
 
@@ -50,7 +50,7 @@ Caches can be force-flushed using ExecutionCacheFlushController.
 ## Reentrant
 ```java
 @Reentrant
-public Task<Void> doSomething() {}
+Task<Void> doSomething() {}
 ```
 Causes your message to be reentrant. See [[reentrancy|Concepts: Reentrancy]].
 
@@ -58,6 +58,6 @@ Causes your message to be reentrant. See [[reentrancy|Concepts: Reentrancy]].
 ## Immutable
 ```java
 @Immutable
-public class SomeMessageDTO {}
+class SomeMessageDTO {}
 ```
 Denotes that an object is considered immutable and therefore the framework does not need to clone it. The application must ensure that the object is actually immutable and does not change once it has been passed to the framework. 
