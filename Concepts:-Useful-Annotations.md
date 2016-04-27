@@ -20,7 +20,7 @@ public interface MyActor extends Actor {}
 ```
 Denotes that this actor should prefer to be placed locally if not already activated and the local node is capable of hosting it. Optional percentile value allows developers to define the likelihood of preferring local placement (default 100). 
 
-# Message Annotations
+# Message Interface Annotations
 ## OneWay
 ```java
 @OneWay
@@ -45,6 +45,14 @@ Task<String> getAccountName(int id);
 This message caches its result, on a per actor, per parameter-set basis.  The data persists for the given duration, or until at least the specified number of entries has been reached (whichever constraint is encountered first).  Cached values are not guaranteed to immediately evict once maxEntries has been reached.
 
 Caches can be force-flushed using ExecutionCacheFlushController.
+
+# Message Implementation Annotations
+## Reentrant
+```java
+@Reentrant
+public Task<Void> doSomething() {}
+```
+Causes your message to be reentrant. See [[reentrancy|Concepts: Reentrancy]].
 
 # DTO Annotations
 ## Immutable
