@@ -1,4 +1,4 @@
-![](http://www.orbit.cloud/img/orbit-logo-black.png)
+![Orbit Logo](http://www.orbit.cloud/img/orbit-logo-black.png)
 
 # What is Orbit?
 Orbit is a framework to write distributed systems using virtual actors on the JVM. A virtual actor is an object that interacts with the world using asynchronous messages.
