@@ -11,7 +11,7 @@ Causes your actor to be a stateless worker. See [[stateless workers|Concepts: St
 @NoIdentity
 public interface MyActor extends Actor {}
 ```
-Denotes that this actor does not have an identity and acts as a singleton. Actor is accessed using getReference() instead of getReference(id).
+Denotes that this actor does not have an identity and acts as a singleton. Actor is accessed using Actor.getReference(clazz) instead of Actor.getReference(clazz, id).
 
 ## PreferLocalPlacement
 ```java
