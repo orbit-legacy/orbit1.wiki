@@ -19,4 +19,4 @@ Events can be replayed to recover the current valid state for the Actor.
 Learn more about event sourcing [[here|Concepts: Event Sourced State]].
 
 # Storage Extensions
-Support for different storage providers is provided using Orbit extensions. A list of extensions is maintained [[here|Extensions]].
+Support for different storage providers is provided using Orbit extensions. A list of extensions is maintained [[here|Extensions Directory]].
