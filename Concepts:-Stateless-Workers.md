@@ -7,9 +7,9 @@ In some specific scenarios this strict runtime behavior is not desired. As a con
 
 For these scenarios, Orbit offers the concept of Stateless Workers.
 
-More than one stateless worker actor with a given identity can exist at once
-Orbit will create stateless workers based on demand
-Stateless workers must not rely on any state existing between calls
+* More than one stateless worker actor with a given identity can exist at once
+* Orbit will create stateless workers based on demand
+* Stateless workers must not rely on any state existing between calls
 
 # Creating A Stateless Worker
 Creating a stateless worker simply requires adding an annotation to your Actor Interface.
