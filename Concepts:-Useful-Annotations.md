@@ -24,7 +24,7 @@ Denotes that this actor should prefer to be placed locally if not already activa
 ## OneWay
 ```java
 @OneWay
-public Task someMessage() { return Task.done(); }
+public Task someMessage();
 ```
 This message is OneWay.  No result (value or status) will be returned, no guarantee that message will be processed.
 The Task might contain an exception if there was a problem locating the target object or serializing the message.
@@ -32,7 +32,7 @@ The Task might contain an exception if there was a problem locating the target o
 ## OnlyIfActivated
 ```java
 @OnlyIfActivated
-public Task someMessage() { return Task.done(); }
+public Task someMessage();
 ```
 This message is only executed if the actor has already been activated.  Unlike normal messages, this will not cause an actor to activate.
 
