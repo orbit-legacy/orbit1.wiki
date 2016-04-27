@@ -1,6 +1,7 @@
 ### Quick Links
 * [[Home]]
 * [[Extensions Directory]]
+* [[Javadocs]]
 
 ### Getting Started
 * [[Prerequisites|Getting Started: Prerequisites]]
