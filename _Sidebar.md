@@ -20,6 +20,7 @@
 * [[Reminders|Concepts: Reminders]]
 * [[Observers|Concepts: Observers]]
 * [[Useful Annotations|Concepts: Useful Annotations]]
+* [[Reentrancy|Concepts: Reentrancy]]
 
 ### Advanced
 * [[JGroups Cluster Config|Advanced: JGroups Cluster Configuration]]
