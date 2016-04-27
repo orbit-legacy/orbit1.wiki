@@ -7,6 +7,8 @@ At any time an actor may be active or inactive. Usually the state of an inactive
 
 Actors are deactivated based on timeout and on server resource usage.
 
+It is heavily inspired by the [Microsoft Orleans](https://github.com/dotnet/Orleans) project.
+
 # Documentation
 The Orbit documentation is located on this wiki. Please see the sidebar to the right for navigation.
 
