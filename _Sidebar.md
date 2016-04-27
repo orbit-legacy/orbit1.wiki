@@ -1,3 +1,5 @@
+![](http://www.orbit.cloud/img/orbit-logo-small.png)
+
 ### Quick Links
 * [[Home]]
 * [[Extensions Directory]]
