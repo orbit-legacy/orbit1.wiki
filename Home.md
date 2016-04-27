@@ -11,4 +11,4 @@ Actors are deactivated based on timeout and on server resource usage.
 The Orbit documentation is located on this wiki. Please see the sidebar to the right for navigation.
 
 # Source Code & Other Projects
-Core framework code is located in the [orbit/orbit](https://github.com/orbit/orbit) project. Various other projects are located in the [orbit org](https://github.com/orbit).
+Core framework code is located in the [orbit/orbit](https://github.com/orbit/orbit) project. Various other projects are located in the [orbit](https://github.com/orbit) org.
