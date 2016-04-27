@@ -1,9 +1,10 @@
+### Quick Links
+* [[Home]]
+* [[Extensions Directory]]
+
 ### Getting Started
 * [[Prerequisites|Getting Started: Prerequisites]]
 * [[Hello World|Getting Started: Hello World]]
-
-### Quick Links
-* [[Extensions Directory]]
 
 ### Concepts
 * [[Actors|Concepts: Actors]]
