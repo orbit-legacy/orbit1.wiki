@@ -19,8 +19,8 @@
 * [[Timers|Concepts: Timers]]
 * [[Reminders|Concepts: Reminders]]
 * [[Observers|Concepts: Observers]]
-* [[Useful Annotations|Concepts: Useful Annotations]]
 * [[Reentrancy|Concepts: Reentrancy]]
+* [[Useful Annotations|Concepts: Useful Annotations]]
 
 ### Advanced
 * [[JGroups Cluster Config|Advanced: JGroups Cluster Configuration]]
