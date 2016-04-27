@@ -1,8 +1,11 @@
 # Overview
-One of the strong guarantees that the orbit scheduler delivers by default is that only one message can be processed at once, further messages are queued and will not be processed until all proceeding messages in the queue have finished processing. Additionally, Orbit will not process messages while any task in the messages execution chain is still executing.
+By default, the Orbit execution serializer requires an activation to completely finish processing one request before invoking the next request.
+An activation cannot process a new request until all of the dependencies of the returned tasks are complete.
 
-Developers are able to mark specific messages as reentrant, this will allow the framework to interleave message processing on the same actor where the processing of a message awaits or results in the return of an in-progress task or chain of tasks.
-Messages will never be processed in parallel but developers may see interleaving on the same thread. It is important that actors which use reentrancy handle this behavior correctly. 
+Actor implementation methods may be marked with the Reentrant annotation to indicate that an activation
+may process another request while waiting for other tasks to complete. 
+
+Orbit still ensures that only a single-thread may be acting on an actor at any one time, so the resultant behavior seen by developers is that the framework may interleave requests. Developers need to ensure that their actor implementation handles this behavior correctly.
 
 ```java
 @Override
