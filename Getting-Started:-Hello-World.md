@@ -1,5 +1,5 @@
 # Overview
-In this guide we’ll cover how to get a very simple Orbit Actors application running in the form of “Hello World”. It shows using a single-module in a single-process environment, often useful for development purposes.
+In this guide we’ll cover how to get a very simple Orbit application running in the form of “Hello World”. It shows using a single-module in a single-process environment, often useful for development purposes.
 
 This tutorial assumes that you have set up a development environment as described in the prerequisites document and have some familiarity with Maven based Java projects.
 
@@ -121,7 +121,6 @@ GMS: address=orbit-helloworld-cluster, cluster=orbit-helloworld-cluster, physica
 -------------------------------------------------------------------
 Here: Welcome to orbit
 You said: 'Welcome to orbit', I say: Hello from 1184389119 !
-Disconnected from the target VM, address: '127.0.0.1:54188', transport: 'socket'
 ```
 
-Congratulations, you have created your first Orbit Actors application!
+Congratulations, you have created your first Orbit application!
