@@ -6,5 +6,6 @@ A Task represents a promise to provide the result of an asynchronous unit of wor
 In reality a Task is a thin wrapper over CompletableFuture which is native to Java and offers a few additional features and a common interface.
 
 # Async
-Internally Orbit leverages [EA Async](https://www.github.com/electronicarts/ea-async), which allows developers to write asynchronous code in a sequential manner. Async is not a transitive dependency in Orbit, so including Orbit will not include async in your project.
+Internally Orbit leverages [EA Async](https://www.github.com/electronicarts/ea-async), which allows developers to write asynchronous code in a sequential manner. 
+However, EA Async is **not** a transitive dependency in Orbit, so including Orbit will not include async in your project.
 We recommend that you include async in your project as it greatly simplifies how you work with actors.
