@@ -21,6 +21,7 @@
 * [[Reminders|Concepts: Reminders]]
 * [[Observers|Concepts: Observers]]
 * [[Reentrancy|Concepts: Reentrancy]]
+* [[Logging|Concepts: Logging]]
 * [[Useful Annotations|Concepts: Useful Annotations]]
 
 ### Advanced
