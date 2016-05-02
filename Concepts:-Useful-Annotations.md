@@ -20,6 +20,14 @@ interface MyActor extends Actor {}
 ```
 Denotes that this actor should prefer to be placed locally if not already activated and the local node is capable of hosting it. Optional percentile value allows developers to define the likelihood of preferring local placement (default 100). 
 
+## NeverDeactivate
+```java
+@NeverDeactivate
+interface MyActor extends Actor {}
+```
+
+Denotes that this actor should prefer not to deactivate once it has been activated, overriding the default deactivation due to inactivity. **Please Note**: This is a hint, the actor will not start automatically and may still be deactivated in the case of node failure. Applications should ping the actor regularly if they need to ensure it is always alive.
+
 # Message Interface Annotations
 ## OneWay
 ```java
