@@ -99,7 +99,7 @@ public Task doClearState()
 {
     return clearState();
 }
-```java
+```
 
 ## Writing State On Deactivation
 Sometimes it is desirable to write state on actor deactivation, this ensures that the latest state is persisted once the actor has been deactivated.
