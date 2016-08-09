@@ -1,7 +1,7 @@
 We take security seriously and every release of Orbit is signed.
 
 #### Reporting Security Problems
-If you wish to report a security issue and do not wish to use GitHub Issues due to the nature of the issue, you can do so by emailing us at `orbit-opensource@ea.com` or using one of the methods listed below. The Orbit public key is listed below should you wish to encrypt your message.
+If you wish to report a security issue and do not wish to use GitHub Issues due to the nature of the issue, you can do so by emailing us at `orbit-opensource[at]ea.com` or using one of the methods listed below. The Orbit public key is listed below should you wish to encrypt your message.
 
 #### Our Keys
 
