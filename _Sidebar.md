@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Extensions Directory]]
 * [[Javadocs]]
+* [[Security and Code Signing]]
 
 ### Getting Started
 * [[Prerequisites|Getting Started: Prerequisites]]
