@@ -2,7 +2,7 @@
 We take security seriously. This page includes information on how to contact us in the event you find a security concern with Orbit. It also lists the public keys you can use to verify a release of Orbit is really from us.
 
 #### Code Signing
-Every release of Orbit is signed using the standard Maven Central procedures using the keys listed on this page.
+Every release of Orbit is signed according to the standard Maven Central procedures using the keys listed on this page.
 
 #### Reporting Security Problems
 If you wish to report a security issue and do not wish to use GitHub Issues due to the nature of the issue, you can do so by emailing us at `orbit-opensource[at]ea.com` or using one of the methods listed below. The Orbit public key is listed below should you wish to encrypt your message.
