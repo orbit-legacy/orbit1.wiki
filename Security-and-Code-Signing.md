@@ -68,7 +68,7 @@ oXOy9cHMrSOT0QeVQ1l5
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-##### Find Us
+#### Find Us
 * Keybase: http://www.keybase.io/orbitframework
 * Twitter: http://www.twitter.com/orbitframework
 * Email: `orbit-opensource[at]ea.com`
