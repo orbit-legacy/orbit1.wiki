@@ -72,4 +72,4 @@ oXOy9cHMrSOT0QeVQ1l5
 * Keybase: https://www.keybase.io/orbitframework
 * Twitter: https://www.twitter.com/orbitframework
 * Email: `orbit-opensource[at]ea.com`
-* Project Maintainer: Joe Hegarty (@JoeHegarty) (https://www.keybase.io/joeh - https://www.twitter.com/JoeHega)
+* Project Maintainer: [Joe Hegarty](https://github.com/joehegarty) (https://www.keybase.io/joeh - https://www.twitter.com/JoeHega)
