@@ -74,4 +74,4 @@ oXOy9cHMrSOT0QeVQ1l5
 * Email: `orbit-opensource[at]ea.com`
 * Project Maintainer: [Joe Hegarty](https://github.com/joehegarty) 
   * Keybase: https://www.keybase.io/joeh
-  * Twitter: https://www.twitter.com/JoeHega)
+  * Twitter: https://www.twitter.com/JoeHega
