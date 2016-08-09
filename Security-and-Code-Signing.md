@@ -69,7 +69,7 @@ oXOy9cHMrSOT0QeVQ1l5
 ```
 
 #### Find Us
-* Keybase: http://www.keybase.io/orbitframework
-* Twitter: http://www.twitter.com/orbitframework
+* Keybase: https://www.keybase.io/orbitframework
+* Twitter: https://www.twitter.com/orbitframework
 * Email: `orbit-opensource[at]ea.com`
-* Lead Developer: Joe Hegarty (http://www.keybase.io/joeh - http://www.twitter.com/JoeHega)
+* Lead Developer: Joe Hegarty (https://www.keybase.io/joeh - https://www.twitter.com/JoeHega)
