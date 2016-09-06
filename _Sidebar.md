@@ -8,9 +8,9 @@
 * [[Hello World|Getting Started: Hello World]]
 
 ### Policies
-* [[Security and Code Signing]]
 * [[Coding Standards]]
 * [[Submission Policy]]
+* [[Security and Code Signing]]
 
 ### Concepts
 * [[Actors|Concepts: Actors]]
