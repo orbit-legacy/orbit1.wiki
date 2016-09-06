@@ -3,6 +3,7 @@
 * [[Extensions Directory]]
 * [[Javadocs]]
 * [[Security and Code Signing]]
+* [[Coding Standards]]
 
 ### Getting Started
 * [[Prerequisites|Getting Started: Prerequisites]]
