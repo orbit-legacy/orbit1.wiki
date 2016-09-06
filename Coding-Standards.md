@@ -70,7 +70,7 @@ package com.ea.orbit.actors;
 Code Style
 ----------
 
-###Braces {#CodingStandards-Braces}
+###Braces
 Opening braces should always be on a new line, always align the opening and closing of a block.
 ```java
 if(someValue.equals("Ferrets"))
