@@ -2,12 +2,15 @@
 * [[Home]]
 * [[Extensions Directory]]
 * [[Javadocs]]
-* [[Security and Code Signing]]
-* [[Coding Standards]]
 
 ### Getting Started
 * [[Prerequisites|Getting Started: Prerequisites]]
 * [[Hello World|Getting Started: Hello World]]
+
+### Policies
+* [[Security and Code Signing]]
+* [[Coding Standards]]
+* [[Submission Policy]]
 
 ### Concepts
 * [[Actors|Concepts: Actors]]
