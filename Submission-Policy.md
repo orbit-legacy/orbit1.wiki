@@ -37,7 +37,7 @@ All Changes Must Be Tested
 -  You should manually exercise any tests that may be relevant
 
 
-Every Check-In Makes the Product Better
+Every Check-In Makes the Product Better (or no worse)
 ----------
 -  You cannot check in any code that decreases the quality of the product.
 -  In cases where you are replacing one system with another, it is preferable that either the replacement is equal to or greater than the system it is replacing, or that you leave both systems in place and allow users to switch to your replacement.
