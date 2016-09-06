@@ -13,6 +13,7 @@ Naming Conventions
 public interface User extends Actor
 {
 }
+
 public class UserActor extends AbstractActor implements User
 {
 }
