@@ -52,7 +52,7 @@ Task<String> getAccountName(int id);
 ```
 This message caches its result, on a per actor, per parameter-set basis.  The data persists for the given duration, or until at least the specified number of entries has been reached (whichever constraint is encountered first).  Cached values are not guaranteed to immediately evict once maxEntries has been reached.
 
-Caches can be force-flushed using ExecutionCacheFlushController.
+Caches can be force-flushed using ExecutionCacheFlushManager.
 
 # Message Implementation Annotations
 ## Reentrant
