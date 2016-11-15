@@ -51,4 +51,4 @@ public class MatchActor extends AbstractActor implements Match {
 | Can be high frequency, seconds and minutes | Should be low frequency, minutes, hours or days                      |
 | Actor deactivation cancels the timer       | Reminder remains after deactivation.                                 |
 | Receive a callback                         | Call a fixed method                                                  |
-| Any actor can use timers                   | Only actors whose interface implements IRemindable can use reminders |
+| Any actor can use timers                   | Only actors whose interface implements Remindable can use reminders |
