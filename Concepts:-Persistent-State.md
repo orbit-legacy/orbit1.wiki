@@ -3,20 +3,77 @@ In Orbit actor state is typically handled as part of the system itself rather th
 
 State is automatically retrieved when an actor is activated. Writing state is developer defined.
 
-# Working with State
-## Active Record
-Active Record state stores the entire current state of the Actor.
+# Working with Persistent State
+## Adding State
 
-State changes overwrite the existing state.
+Adding active record state to an actor in Orbit is simple. When extending AbstractActor the developer simply passes a state object as a generic parameter.
 
-Learn more about active record [[here|Concepts: Active Record State]].
+The state object must be serializeable.
 
-## Event Sourcing
-Event Sourced state stores the history of an Actor’s state by recording Events which changed the Actor’s state.
+```java
+public class StatefulActor extends AbstractActor<StatefulActor.State> implements Some
+{
+    public static class State
+    {
+        String lastMessage;
+    }
+}
+```
 
-Events can be replayed to recover the current valid state for the Actor.
+## Accessing State
 
-Learn more about event sourcing [[here|Concepts: Event Sourced State]].
+Accessing active record state in a stateful actor is simple. The state methods provides access to the current state.
+ ```java
+public Task doSomeState()
+{
+    System.out.println(state().lastMessage);
+    state().lastMessage = "Meep";
+    return Task.done();
+}
+```
+ 
+## Retrieving State
+Active record state is automatically retrieved when an actor is activated.
 
-# Storage Extensions
-Support for different storage providers is provided using Orbit extensions. A list of extensions is maintained [[here|Extensions Directory]].
+Developers can also manually re-retrieve the state using the readState method.
+
+```java
+public Task doReadState()
+{
+    await(readState());
+    // New state is accessible here	
+    return Task.done();
+}
+```
+
+## Writing State
+The writing of active record state is determined only by developers, Orbit will not automatically write state.
+
+```java
+public Task doWriteState()
+{
+    return writeState();
+}
+```
+
+## Clearing State
+While actors are never created or destroyed in Orbit, developers can choose to clear an actors state if they wish.
+
+```java
+public Task doClearState()
+{
+    return clearState();
+}
+```
+
+## Writing State On Deactivation
+Sometimes it is desirable to write state on actor deactivation, this ensures that the latest state is persisted once the actor has been deactivated.
+
+```java
+@Override
+public Task deactivateAsync()
+{
+    await(writeState());
+    return super.deactivateAsync();
+}
+```
