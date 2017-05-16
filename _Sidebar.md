@@ -18,7 +18,6 @@
 * [[Tasks & Async|Concepts: Tasks and Async]]
 * [[Runtime vs Core|Concepts: Runtime vs Core]]
 * [[Persistent State|Concepts: Persistent State]]
-  * [[Active Record|Concepts: Active Record State]]
 * [[Streams|Concepts: Streams]]
 * [[Stateless Workers|Concepts: Stateless Workers]]
 * [[Timers|Concepts: Timers]]
