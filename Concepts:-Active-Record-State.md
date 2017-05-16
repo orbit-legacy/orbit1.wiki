@@ -1,7 +1,7 @@
 # Overview
-Active Record state persistence stores the entire current state of the Actor.
+In Orbit actor state is typically handled as part of the system itself rather than storage strategies being entirely defined by the developer.
 
-State changes overwrite the existing state.
+State is automatically retrieved when an actor is activated. Writing state is developer defined.
 
 # Working with Active Record
 ## Adding State
