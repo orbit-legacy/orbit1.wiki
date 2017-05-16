@@ -20,7 +20,6 @@
 * [[Persistent State|Concepts: Persistent State]]
   * [[Active Record|Concepts: Active Record State]]
   * [[Event Sourcing|Concepts: Event Sourced State]]
-* [[Transactions|Concepts: Distributed Transactions]]
 * [[Streams|Concepts: Streams]]
 * [[Stateless Workers|Concepts: Stateless Workers]]
 * [[Timers|Concepts: Timers]]
