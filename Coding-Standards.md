@@ -7,7 +7,7 @@ We realize that standards are often contentious and believe that having any stan
 Naming Conventions 
 ----------
 
-###Classes / Interfaces
+### Classes / Interfaces
 **Use PascalCase** 
 ```java
 public interface User extends Actor
@@ -19,7 +19,7 @@ public class UserActor extends AbstractActor implements User
 }
 ```
 
-###Enums
+### Enums
 
 **Use PascalCase for name, SHOUTING_CASE for constants** 
 ```java
@@ -30,14 +30,14 @@ public enum StageMode
 }
 ```
 
-###Methods 
+### Methods 
 **Use camelCase**
 ```java
 public void doSomeStuff()
 {
 }
 ```
-###Member Variables
+### Member Variables
 **Use camelCase**
 ```java
 public class SecurityFilter
@@ -46,7 +46,7 @@ public class SecurityFilter
 }
 ```
 
-###Local Variables and Arguments
+### Local Variables and Arguments
 **Use camelCase**
 ```java
 public static int sum(int leftHandSide, int rightHandSide)
@@ -56,13 +56,13 @@ public static int sum(int leftHandSide, int rightHandSide)
 }
 ```
 
-###Constants
+### Constants
 **Use SHOUTING_CASE**
 ```java
 public static final byte NORMAL_MESSAGE = 0;
 ```
 
-###Package Names
+### Package Names
 **Use lowercase** 
 ```java
 package com.ea.orbit.actors;
@@ -71,7 +71,7 @@ package com.ea.orbit.actors;
 Code Style
 ----------
 
-###Braces
+### Braces
 Opening braces should always be on a new line, always align the opening and closing of a block.
 ```java
 if(someValue.equals("Ferrets"))
@@ -82,7 +82,7 @@ if(someValue.equals("Ferrets"))
 }
 ```
 
-###Assignment / Comparison
+### Assignment / Comparison
 Always include a space before and after an assignment or comparison.
 ```java
 someValue += 1;
@@ -91,14 +91,14 @@ if(someValue == 1)
 }
 ```
 
-###Brackets
+### Brackets
 Never include a space after an opening bracket or before a closing bracket, optionally include one before an opening bracket.
 ```java
 if (someValue.equals("Ferrets"))
 if(someValue.equals("Ferrets"))
 ```
 
-###Method/Class Annotations
+### Method/Class Annotations
 Always annotate on a separate line above.
 ```java
 @GET 
@@ -109,7 +109,7 @@ public HealthCheckDto getHealthCheck()
 }
 ```
 
-###Member Variable/Method Argument Annotations
+### Member Variable/Method Argument Annotations
 Always annotate on a separate line above for member variables. Always annotate on the same line for method arguments.
 ```java
 @Inject
