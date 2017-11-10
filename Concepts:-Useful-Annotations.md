@@ -78,7 +78,7 @@ Causes your message to be reentrant. See [[reentrancy|Concepts: Reentrancy]].
 
 ## SkipUpdateLastAccess
 ```java
-@ SkipUpdateLastAccess
+@SkipUpdateLastAccess
 Task<Void> doSomething() {}
 ```
 Does not update the actors last access time thus preventing the message from extending the actor timeout.
