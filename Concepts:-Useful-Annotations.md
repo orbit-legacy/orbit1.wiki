@@ -81,7 +81,7 @@ Causes your message to be reentrant. See [[reentrancy|Concepts: Reentrancy]].
 @SkipUpdateLastAccess
 Task<Void> doSomething() {}
 ```
-Does not update the actors last access time thus preventing the message from extending the actor timeout.
+Does not update the actors last access time thus preventing the message from extending the actor time to live.
 
 # DTO Annotations
 ## Immutable
