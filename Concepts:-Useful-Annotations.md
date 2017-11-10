@@ -28,6 +28,13 @@ interface MyActor extends Actor {}
 
 Denotes that this actor should prefer not to deactivate once it has been activated, overriding the default deactivation due to inactivity. **Please Note**: This is a hint, the actor will not start automatically and may still be deactivated in the case of node failure. Applications should ping the actor regularly if they need to ensure it is always alive.
 
+## TimeToLive
+```java
+@TimeToLive(value=10, timeUnit=TimeUnit.MINUTES)
+interface MyActor extends Actor {}
+```
+Overrides the default time to live on an actor type.
+
 # Message Interface Annotations
 ## OneWay
 ```java
@@ -54,6 +61,13 @@ This message caches its result, on a per actor, per parameter-set basis.  The da
 
 Caches can be force-flushed using ExecutionCacheFlushManager.
 
+## Timeout
+```java
+@Timeout(value=10, timeUnit=TimeUnit.SECONDS)
+Task <String> getAccountName(); 
+```
+Overrides the default message timeout for the given actor message.
+
 # Message Implementation Annotations
 ## Reentrant
 ```java
@@ -61,6 +75,13 @@ Caches can be force-flushed using ExecutionCacheFlushManager.
 Task<Void> doSomething() {}
 ```
 Causes your message to be reentrant. See [[reentrancy|Concepts: Reentrancy]].
+
+## SkipUpdateLastAccess
+```java
+@ SkipUpdateLastAccess
+Task<Void> doSomething() {}
+```
+Does not update the actors last access time thus preventing the message from extending the actor timeout.
 
 # DTO Annotations
 ## Immutable
