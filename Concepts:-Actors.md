@@ -96,3 +96,10 @@ public class SomeActor extends AbstractActor implements Some
     }
 }
 ```
+
+## Requesting Deactivation
+It is sometimes useful for an application to request deactivation of an actor if it knows it is no longer needed.
+
+```java
+    Actor.deactivate(actorRef);
+```
