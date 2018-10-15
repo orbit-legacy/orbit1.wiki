@@ -1,4 +1,4 @@
-<img src="https://www.orbit.cloud/img/orbit-logo-black.png" alt="Orbit Logo" width="300px"/>
+<img src="http://www.orbit.cloud/img/orbit-logo-black.png" alt="Orbit Logo" width="300px"/>
 
 # What is Orbit?
 Orbit is a framework to write distributed systems using virtual actors on the JVM. A virtual actor is an object that interacts with the world using asynchronous messages.
